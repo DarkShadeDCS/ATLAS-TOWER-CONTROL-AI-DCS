@@ -1,6 +1,6 @@
-# 🇬🇧 ATLAS Tower Control AI is currently under development. More features and improvements are coming soon.
+# 🇬🇧 ATLAS Tower Control AI is currently under development.
 
-# 🇪🇸 ATLAS Tower Control AI se encuentra actualmente en desarrollo. Próximamente llegarán nuevas funciones y mejoras.
+# 🇪🇸 ATLAS Tower Control AI se encuentra actualmente en desarrollo.
 
 
 
