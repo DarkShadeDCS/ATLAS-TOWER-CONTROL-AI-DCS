@@ -30,3 +30,5 @@ ATLAS supervisa en tiempo real la posición de las aeronaves y el tráfico cerca
 Gracias a la inteligencia artificial y a la integración de comunicaciones por voz mediante SimpleRadio Standalone (SRS), ATLAS proporciona una experiencia mucho más inmersiva, haciendo que cada vuelo se sienta como una operación dentro de un entorno real de control aéreo.
 
 **ATLAS — Tu torre inteligente, tu espacio aéreo.**
+
+<img width="1254" height="1254" alt="atlasai" src="https://github.com/user-attachments/assets/3c4810b6-21c0-49bd-9be1-8c27e6692500" />
