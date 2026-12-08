@@ -1,3 +1,10 @@
+# 🇬🇧 ATLAS Tower Control AI is currently under development. More features and improvements are coming soon.
+
+# 🇪🇸 ATLAS Tower Control AI se encuentra actualmente en desarrollo. Próximamente llegarán nuevas funciones y mejoras.
+
+
+
+
 # 🇬🇧 ATLAS Tower Control AI
 
 ATLAS Tower Control AI is an intelligent air traffic control system for DCS World that brings realistic, dynamic and interactive ATC communications to the simulator.
